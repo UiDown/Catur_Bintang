@@ -1,3 +1,19 @@
+<p align="center">
+  <img src="main-photo.jpg" alt="Catur Bintang" width="100%">
+</p>
+
+# ♟️ Catur Bintang
+
+**Main catur 3D di Android melawan mesin Kejora — gratis, tanpa iklan, dan bisa dimainkan offline!**
+
+## ⬇️ DOWNLOAD
+
+### 👉 [DOWNLOAD Catur Bintang v10.1 untuk Android](https://github.com/UiDown/Catur_Bintang/releases/tag/v10.1)
+
+Klik tautan besar di atas, lalu pilih berkas **APK** untuk mengunduh dan memasang aplikasi Catur Bintang versi 10.1 di HP Android Anda.
+
+---
+
 # Catur Bintang
 
 **Arena Tactician para Bintang**
@@ -18,19 +34,13 @@ Catur 3D gratis tanpa iklan untuk Android, diterbitkan oleh **UiDown**. Main sep
 
 ## Tentang Kejora
 
-Kejora adalah engine catur UCI dengan jaringan saraf NNUE yang dilatih dari permainan sendiri. Versi 1.3 menuning 28 konstanta search dengan SPSA. Dalam 120 game melawan Stockfish UCI_Elo 3190 pada time control cepat, Kejora mencetak 21,3%, setara kira-kira 2960 pada skala tersebut dengan error besar. Itu perkiraan skala UCI_Elo, bukan rating FIDE.
+Kejora adalah engine catur orisinal karya UiDown yang menjadi lawan komputer di Catur Bintang. Source code Kejora diterbitkan terpisah dengan lisensi MIT: https://github.com/UiDown/Kejora
 
-Kode Kejora diterbitkan dengan lisensi MIT.
+## Lisensi
 
-## Unduh
+Kejora: MIT (di repo Kejora). Aset, nama, dan aplikasi Catur Bintang: © UiDown, tidak dilisensikan untuk didistribusikan ulang.
 
-Rilis resmi diumumkan di halaman Releases repo ini dan tautan store UiDown.
+## Dukung
 
-## Lisensi dan dukungan
-
-- Aplikasi Catur Bintang: © 2026 UiDown, gratis diunduh.
-- Engine Kejora: MIT.
-- Kebijakan privasi: [PRIVACY.md](PRIVACY.md)
-- Dukung pengembangan: https://ko-fi.com/uidown
-
-Kode Catur Bintang dan Kejora ditulis dengan bantuan Claude, AI dari Anthropic!
+- Ko-fi: https://ko-fi.com/uidown
+- Saweria: https://saweria.co/UiDown
