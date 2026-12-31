@@ -33,4 +33,4 @@ Rilis resmi diumumkan di halaman Releases repo ini dan tautan store UiDown.
 - Kebijakan privasi: [PRIVACY.md](PRIVACY.md)
 - Dukung pengembangan: https://ko-fi.com/uidown
 
-Kode Catur Bintang dan Kejora ditulis dengan bantuan Claude, AI dari Anthropic, atas permintaan UiDown. Ini bukan produk resmi Anthropic.
+Kode Catur Bintang dan Kejora ditulis dengan bantuan Claude, AI dari Anthropic!
